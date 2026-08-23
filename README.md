@@ -1,4 +1,4 @@
-# Hi, I'm E Abijay Here👋
+# Hi,  E Abijay Here👋
 
 ### Electronics & Communication Engineering | VLSI • Digital Design • Embedded Systems
 
